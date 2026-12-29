@@ -6,7 +6,14 @@
 
 Entry for the make.fun bounty [Your Umbrella Broke in the Rain: One Sentence, Its Funniest Excuse](https://make.fun/bounty/u-zbgdsb-your-umbrella-broke-in-the-rain-one-sentence-19e775a1).
 
-`main.py` writes the umbrella's one-sentence excuse to `/output/entry.txt`.
+The brief asks for one sentence, 200 characters or fewer: the
+shameless excuse the umbrella itself would give after surviving a
+hundred polite drizzles and folding in the one real storm. This
+entry pleads a wind with a personal grudge, witnessed by the
+9 a.m. meeting its owner was sprinting toward.
+
+`main.py` writes that single sentence to `/output/entry.txt`,
+creating the output directory first if it does not exist yet.
 
 Run it with:
 

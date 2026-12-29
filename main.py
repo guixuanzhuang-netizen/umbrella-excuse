@@ -1,3 +1,4 @@
+# The umbrella's own one-sentence excuse, 200 characters max.
 import os
 
 LINE = (
